@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>影视基地 · 多棚排班看板</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <h1>影视基地 · 排班看板</h1>
+        <span class="sub">多棚键鼠排期 / 器材调拨</span>
+      </div>
+      <div class="spacer"></div>
+      <div id="daytabs" class="daytabs" role="tablist" aria-label="拍摄日"></div>
+      <button id="toggle-board" class="btn primary" type="button">打开排班总板</button>
+    </header>
+    <main id="view" class="view">
+      <section id="summary" class="summary" aria-label="当日通告简表">
+        <div class="loading">载入当日通告…</div>
+      </section>
+    </main>
+  </div>
+  <div id="toast-host" class="toast-host" aria-live="polite"></div>
+  <script type="module" src="/boot.js"></script>
+</body>
+</html>

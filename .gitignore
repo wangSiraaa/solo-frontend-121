@@ -1,0 +1,13 @@
+node_modules/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+coverage/
+dist/
+tmp/
+.tmp/
+*.tsbuildinfo
+playwright-report/
+test-results/

@@ -1,0 +1,17 @@
+{
+  "name": "film-lot-scheduler",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "影视基地多棚键鼠排班看板 + 器材调拨后端（本地版）",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node tests/run.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}
